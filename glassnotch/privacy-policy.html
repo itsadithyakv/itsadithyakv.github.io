@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glassnotch privacy policy</title>
+<meta name="description" content="Glassnotch collects no data. What it shows stays on your PC, and it never sends anything about you.">
+<!-- Published at https://itsadithyakv.github.io/glassnotch/privacy-policy.html (repo itsadithyakv/itsadithyakv.github.io).
+     This copy in the Glassnotch repo is the source; copy changes across when you edit it. -->
+<style>
+  :root { --ink:#1b2333; --soft:#5d677a; --bg:#f6f8fc; --brand:#1f5fcc; --card:#ffffff; --line:#e1e7f1; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#eef2fa; --soft:#a9b3c6; --bg:#121622; --brand:#7fb2ff; --card:#1a2030; --line:#2a3246; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 20px; }
+  header { display:flex; align-items:center; gap:16px; margin-bottom:6px; }
+  header svg { width:56px; height:56px; flex:none; }
+  h1 { margin:0; font-size:32px; line-height:1.15; color:var(--brand); }
+  h2 { margin:32px 0 4px; font-size:19px; }
+  p, li { margin:6px 0; }
+  ul { padding-left:22px; margin:6px 0; }
+  .soft { color:var(--soft); font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:22px 0; }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <!-- The app's own icon (src\Glassnotch.App\Platform\AppIcon.cs, design A, on its 1024 grid). -->
+    <svg viewBox="64 64 896 896" aria-hidden="true">
+      <rect x="96" y="196" width="832" height="632" rx="160" fill="#8DBBFF"/>
+      <path fill="#3A86FF" d="M256 196H768A46 46 0 0 0 722 242V284A88 88 0 0 1 634 372H390A88 88 0 0 1 302 284V242A46 46 0 0 0 256 196Z"/>
+      <rect x="412" y="250" width="200" height="56" rx="28" fill="#DCE9FF"/>
+    </svg>
+    <h1>Glassnotch privacy policy</h1>
+  </header>
+  <p class="soft">Glassnotch: Notch &amp; Live Activities for Windows, by PaperKite. Last updated 5 December 2026 (version 1.0.0).</p>
+
+  <div class="card"><strong>Glassnotch doesn't collect any data. It never sends anything about you, your PC or how you use
+    it.</strong> There's no Glassnotch account, no analytics or tracking, no crash reports and no ads. Everything the
+    notch shows is read on your PC and stays there. The developer receives something from you only if you choose to
+    write.</div>
+
+  <h2>Network use</h2>
+  <p>Glassnotch works offline. It connects to the internet in only two ways:</p>
+  <ul>
+    <li><strong>The Microsoft Store</strong>, through its own purchase system: to show Glassnotch Pro's price, to buy or
+      restore Pro, and, when Glassnotch starts or its Settings open, to ask whether the Microsoft Store account on your PC
+      owns Pro. Glassnotch adds nothing about you or your PC to these requests. Microsoft handles them, and any payment,
+      under the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. Glassnotch never
+      sees your payment details. Once confirmed, Pro is remembered on your PC, so it keeps working offline.</li>
+    <li><strong>A calendar link, only if you add one</strong> (Glassnotch Pro, off until you paste a link and agree):
+      Glassnotch downloads that calendar from the address you gave, over HTTPS only, when you add it and then every 15
+      minutes, to show your next meeting. That calendar's provider sees an ordinary request from your PC (your internet
+      address and "Glassnotch/1.0" as the app's name), as it would from any calendar app. The calendar stays in memory,
+      and only the next 36 hours of it are kept.</li>
+  </ul>
+  <p>Links open in your browser only when you click them: a meeting's Join button, a website you added to your
+  favourites, and Microsoft Store pages from Settings.</p>
+
+  <h2>What Glassnotch looks at to work</h2>
+  <p>All of this happens on your PC, and none of it is sent anywhere. Unless it's listed under "What stays on your PC"
+  below, it's kept in memory only and is gone when Glassnotch quits.</p>
+  <ul>
+    <li><strong>What's playing:</strong> from Windows' media controls, the app, title, artist, album, artwork and
+      position of what's playing, and play, pause, skip or seek when you ask. Glassnotch never records or listens to the
+      sound.</li>
+    <li><strong>Your PC's state:</strong> the time, battery and charging, volume and each app's volume, brightness, your
+      audio devices, CPU and GPU temperature and use, memory, disk space, internet speed (from your network adapter's own
+      counters), whether you're online or on a VPN, USB drives (name and size), paired Bluetooth devices (name, connected
+      or not, and the battery level Windows already has), and downloads in progress in your Downloads folder (their names
+      and sizes).</li>
+    <li><strong>The Wi-Fi name:</strong> on Windows 11 24H2 and later, Windows shares it only with apps allowed to use
+      your location. Glassnotch never asks for that itself: if you've already allowed it, Glassnotch uses it only to show
+      the Wi-Fi name. It never reads or keeps where you are.</li>
+    <li><strong>Camera and microphone in use:</strong> Windows tells Glassnotch when an app uses them, and Glassnotch
+      shows that app's name. It never sees or hears what they capture.</li>
+    <li><strong>The screen behind the notch:</strong> to draw its glass, Glassnotch reads the small area of the screen
+      behind and just around the island. That picture stays in memory and is never saved.</li>
+    <li><strong>Your windows:</strong> which app is in front, where windows are and whether something is full screen, so
+      the notch can step aside, and the titles and icons of open windows for the app switcher. With the clean taskbar on,
+      it also lists your corner (tray) icons from Windows' own settings.</li>
+    <li><strong>The pointer:</strong> where it is and when you click or scroll on the island. While the island is open,
+      Glassnotch also notices a click outside it, so it can close. It doesn't watch the keyboard and never sees what you
+      type.</li>
+    <li><strong>The Stash</strong> (Glassnotch Pro):
+      <ul>
+        <li>what you copy (text and pictures, the last few items). This is never written to disk. Passwords and anything
+          an app marks as private or not for clipboard history are skipped;</li>
+        <li>your latest screenshot: Glassnotch watches Windows' Screenshots folder for new pictures and keeps a small
+          copy of the newest one (it does this in the free version too, where it isn't shown);</li>
+        <li>the file shelf: files you drop on it are never copied or moved. Glassnotch keeps only where they are.</li>
+      </ul></li>
+    <li><strong>Notifications and calls</strong> (Glassnotch Pro, off until you switch them on and allow them in
+      Windows' own prompt): the app's name and logo and the first part of a notification's title and text, to show it in
+      the notch.</li>
+    <li><strong>Your next meeting</strong> (Glassnotch Pro, only after you allow it in Windows' own prompt): the next 36
+      hours of your Windows calendar, meaning the title, time, place and, to find a Join button, the meeting's
+      details.</li>
+    <li><strong>Focus sessions:</strong> while a session runs, which app is in front and how often you switch, for your
+      session's summary. If you block websites (Glassnotch Pro), Glassnotch reads the address in your browser and keeps
+      only the site's name, to check it against your list. A blocked app or site is covered by a frosted sheet, drawn
+      from a blurred picture of that part of the screen, in memory. Nothing is closed.</li>
+    <li><strong>Glasspane</strong>, by the same developer: if it's installed and running, the two apps talk to each other
+      on your PC. Glassnotch sends it commands (such as show a window, or a focus session started), and Glasspane tells
+      Glassnotch the titles and app names of the windows it has pinned.</li>
+    <li><strong>Your own scripts:</strong> the <code>glassnotch post</code> command lets programs on your PC (including
+      Claude Code) show an activity in the notch. Glassnotch shows what they send and keeps nothing.</li>
+  </ul>
+
+  <h2>What stays on your PC</h2>
+  <p>Glassnotch keeps these in its own folder on your PC, and never sends them anywhere:</p>
+  <ul>
+    <li>your settings, which can include your favourite apps and websites, world clocks, alarm and reminder labels,
+      notification keywords, apps and sites for focus, app rules, and the calendar link if you added one (keep it private:
+      anyone with the link can read that calendar);</li>
+    <li>your quick notes, timers and stopwatch laps;</li>
+    <li>your recent focus sessions (when, for how long, how often you switched, and the app you used most);</li>
+    <li>the files on your shelf (their locations only), if you choose to keep them after a restart;</li>
+    <li>whether you own Pro, encrypted for your Windows account;</li>
+    <li>with the clean taskbar on, a copy of your original taskbar settings, so they can always be put back exactly;</li>
+    <li>a small local log of events and errors, which can include an app or favourite's name or a file's location. It
+      never includes what you copy, notification text, window titles, your calendar or websites.</li>
+  </ul>
+  <p>Uninstalling Glassnotch removes them.</p>
+
+  <h2>Children</h2>
+  <p>Glassnotch collects no information from anyone, including children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy ever changes, the new version will appear here with a new date. Questions are welcome at
+  <a href="mailto:adithyakrishnan.vinod@gmail.com">adithyakrishnan.vinod@gmail.com</a> or
+  <a href="https://github.com/itsadithyakv/itsadithyakv.github.io/issues">github.com/itsadithyakv/itsadithyakv.github.io/issues</a>
+  (issues there are public). If you write, the developer receives your email address and whatever you include, and uses
+  it only to answer you.</p>
+</main>
+</body>
+</html>
