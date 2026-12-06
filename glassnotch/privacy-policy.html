@@ -34,7 +34,7 @@
     </svg>
     <h1>Glassnotch privacy policy</h1>
   </header>
-  <p class="soft">Glassnotch: Notch &amp; Live Activities for Windows, by PaperKite. Last updated 5 December 2026 (version 1.0.0).</p>
+  <p class="soft">Glassnotch: Notch &amp; Live Activities for Windows, by PaperKite. Last updated 6 December 2026 (version 1.2.1).</p>
 
   <div class="card"><strong>Glassnotch doesn't collect any data. It never sends anything about you, your PC or how you use
     it.</strong> There's no Glassnotch account, no analytics or tracking, no crash reports and no ads. Everything the
@@ -78,11 +78,17 @@
     <li><strong>The screen behind the notch:</strong> to draw its glass, Glassnotch reads the small area of the screen
       behind and just around the island. That picture stays in memory and is never saved.</li>
     <li><strong>Your windows:</strong> which app is in front, where windows are and whether something is full screen, so
-      the notch can step aside, and the titles and icons of open windows for the app switcher. With the clean taskbar on,
-      it also lists your corner (tray) icons from Windows' own settings.</li>
+      the notch can step aside, and the titles and icons of open windows for the app switcher. To decide whether to step
+      aside, Glassnotch also asks the window under the notch, through Windows' accessibility features (the way a screen
+      reader does), what kind of thing is there: a tab, a button, a box or just a page. It reads only that kind, never its
+      name or text, and it never clicks or types anything. It notices when that window's title changes (a new tab, for
+      example) only to ask again. With the clean taskbar on, it also lists your corner (tray) icons from Windows' own
+      settings.</li>
     <li><strong>The pointer:</strong> where it is and when you click or scroll on the island. While the island is open,
-      Glassnotch also notices a click outside it, so it can close. It doesn't watch the keyboard and never sees what you
-      type.</li>
+      Glassnotch also notices a click outside it, so it can close.</li>
+    <li><strong>The keyboard:</strong> only while you write a note in the island (Glassnotch Pro). The keys you press
+      then go to Glassnotch, to make the note, until you save it, cancel or click elsewhere. Otherwise Glassnotch doesn't
+      watch the keyboard and never sees what you type.</li>
     <li><strong>The Stash</strong> (Glassnotch Pro):
       <ul>
         <li>what you copy (text and pictures, the last few items). This is never written to disk. Passwords and anything
@@ -104,8 +110,15 @@
     <li><strong>Glasspane</strong>, by the same developer: if it's installed and running, the two apps talk to each other
       on your PC. Glassnotch sends it commands (such as show a window, or a focus session started), and Glasspane tells
       Glassnotch the titles and app names of the windows it has pinned.</li>
-    <li><strong>Your own scripts:</strong> the <code>glassnotch post</code> command lets programs on your PC (including
-      Claude Code) show an activity in the notch. Glassnotch shows what they send and keeps nothing.</li>
+    <li><strong>Your own scripts:</strong> the <code>glassnotch post</code> command lets programs on your PC show an
+      activity in the notch. Glassnotch shows what they send and keeps nothing.</li>
+    <li><strong>AI coding agents</strong> (Glassnotch Pro, only if you add the <code>glassnotch hook</code> command to
+      Claude Code's or Codex's own settings): the agent passes Glassnotch what it's doing, meaning the project folder's
+      name, what it asks permission for (such as the command, file or web address), and the start of its reply and any
+      question it ends on. Glassnotch also finds that session's window and reads its app icon, so a click can bring it to
+      the front. Nothing is read from the agent's window or files. If you answer Allow or Deny in the island, the answer
+      goes back to the agent through a channel on your PC that only your Windows account can use. It's kept in memory
+      only, never saved or sent anywhere.</li>
   </ul>
 
   <h2>What stays on your PC</h2>
